@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>iPhone Product — iPhoneMall</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html">iPhone<span>Mall</span></a>
+  <div class="search"><span>⌕</span><input id="detailSearch" placeholder="Search iPhone, model, storage..."></div>
+  <nav><a href="index.html">Home</a><a href="index.html#products">iPhones</a><a href="index.html#deals">Deals</a></nav>
+  <button class="cart-pill" id="cartBtn">🛒 <span>Cart</span> <b id="cartCount">0</b></button>
+</header>
+<div class="shipping">🚚 <strong>Fast delivery</strong> • M-Pesa accepted • Shop support: <strong>0725358095</strong></div>
+
+<main class="detail-page">
+  <div class="detail-crumb"><a href="index.html">Home</a> / iPhones / <span id="crumbName">Product</span></div>
+  <section class="product-detail">
+    <div class="gallery">
+      <div class="gallery-main"><span id="badge" class="product-badge"></span><img id="mainImage" alt="iPhone product"></div>
+      <div class="gallery-note">✓ Real product image • <b>With box option available</b></div>
+    </div>
+    <div class="info">
+      <p class="kicker">IPHONE • QUALITY CHECKED</p>
+      <h1 id="name"></h1>
+      <div class="rating"><span>★★★★★</span> <b>4.9</b> <a href="#reviews">2,742 Customer reviews</a></div>
+      <div class="offer"><b>🔥 Limited Offer</b><span>While stock lasts</span></div>
+      <div class="price-line"><strong id="price"></strong><del id="old"></del><em id="discount"></em></div>
+      <div class="service"><span>✓</span> Fulfilled by <b>iPhoneMall</b></div>
+
+      <div class="option"><label>Color:</label><div class="chips"><button class="selected" id="color"></button></div></div>
+      <div class="option"><label>Storage:</label><div class="chips"><button class="selected" id="storage"></button></div></div>
+      <div class="option"><label>Package:</label><div class="chips"><button class="selected">With original box</button><button>Phone only</button></div></div>
+
+      <div class="delivery-box"><b>🚚 Delivery Information</b><span>Contact us on <strong>0725358095</strong> to arrange delivery and confirm your location.</span></div>
+
+      <div class="quantity"><label>Quantity</label><button id="minus">−</button><b id="qty">1</b><button id="plus">+</button></div>
+      <div class="actions"><button class="add" id="add">Add to Cart</button><button class="buy" id="buy">Buy Now</button><button class="heart">♡</button></div>
+      <p class="secure">🔐 Secure shopping • 📦 Quality checked • 💬 WhatsApp support</p>
+    </div>
+  </section>
+
+  <section class="details-section">
+    <div class="tabs"><button class="tab active">Product details</button><button class="tab">Specifications</button><button class="tab" id="reviews">Reviews</button></div>
+    <div class="detail-grid"><div><h2 id="detailTitle"></h2><p id="description"></p></div><div class="specs" id="specs"></div></div>
+  </section>
+</main>
+
+<aside class="cart" id="cart"><div class="cart-head"><h3>Your cart</h3><button id="closeCart">×</button></div><div id="cartItems"></div><div class="cart-total"><span>Total</span><strong id="cartTotal">KSh 0</strong></div><button class="buy" id="checkout">Checkout with M-Pesa</button><p class="cart-note">Pay to <b>0725358095</b>. The checkout will show your order total.</p></aside><div class="shade" id="shade"></div>
+<script src="products.js"></script><script src="app.js"></script><script src="product.js"></script>
+</body></html>
